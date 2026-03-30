@@ -25,3 +25,22 @@ if __name__ == "__main__":
     print("Reversed:", reverse_array(arr))
     print("Max:", find_max(arr))
     print("Second Largest:", second_largest(arr))
+    # recursion.py
+
+# Factorial using recursion
+def factorial(n):
+    if n == 0 or n == 1:
+        return 1
+    return n * factorial(n - 1)
+
+
+# Fibonacci using recursion
+def fibonacci(n):
+    if n <= 1:
+        return n
+    return fibonacci(n - 1) + fibonacci(n - 2)
+
+
+if __name__ == "__main__":
+    print("Factorial of 5:", factorial(5))
+    print("Fibonacci of 6:", fibonacci(6))
